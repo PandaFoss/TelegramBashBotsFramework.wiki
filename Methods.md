@@ -10,13 +10,13 @@ The following symbols are used to represent the state they are in:
 
 ❌ **->** not implemented (yet)
 
-| ✅ - **getMe** |
+| ✅ - [**getMe**](https://core.telegram.org/bots/api#getme) |
 | ---- |
 
-| ✅ - **logOut** |
+| ✅ - [**logOut**](https://core.telegram.org/bots/api#logout) |
 | ---- |
 
-| ⚠️ - **sendMessage**   |
+| ⚠️ - [**sendMessage**](https://core.telegram.org/bots/api#sendmessage)   |
 | ---- |
 |✅ - chat_id|
 |✅ - text|
@@ -28,7 +28,7 @@ The following symbols are used to represent the state they are in:
 |❌ - allow_sending_without_reply|
 |❌ - reply_markup|
 
-| ✅ - **forwardMessage**   |
+| ✅ - [**forwardMessage**](https://core.telegram.org/bots/api#forwardmessage)   |
 | ---- |
 |✅ - chat_id|
 |✅ - from_chat_id|
